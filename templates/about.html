@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About ClauseGuard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="{{ url_for('home') }}">ClauseGuard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('home') }}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="{{ url_for('about') }}">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('analyze') }}">Analyze</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('contact') }}">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('login') }}">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary" href="{{ url_for('signup') }}">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto p-5 rounded shadow-lg about-section-bg">
+                <h1 class="display-4 text-center mb-4 animated-heading">Our Story: Why ClauseGuard Exists</h1>
+                <div class="text-center mb-4">
+                    <i class="bi bi-lightbulb-fill icon-large display-1 text-primary"></i> <!-- Logo Placeholder -->
+                </div>
+                <p class="lead">My journey to create ClauseGuard began with a deeply personal and <strong>painful experience</strong>. I was an aspiring actor, full of dreams and ready to sign my first big contract. I trusted the process, I trusted the people, and I <strong>blindly signed</strong> a document filled with legal jargon I didn't understand.</p>
+                <p>The contract contained a clause that was a <strong>trap</strong>: it stated I couldn't work anywhere else for a specific period, and my payment was entirely at their discretion â only if they "liked" my acting. If they didn't, I'd get nothing, and still be bound by the exclusivity. I was <strong>scammed</strong>, left with no income, and unable to pursue other opportunities. The feeling of <strong>helplessness and betrayal</strong> was overwhelming.</p>
+                <p>That experience ignited a fire within me. I realized that countless individuals, just like me, are vulnerable to predatory clauses hidden in complex legal documents. We sign terms of service, app agreements, and contracts every day without truly understanding what we're committing to. This <strong>information asymmetry</strong> is a huge problem.</p>
+                <hr class="my-4">
+                <h2 class="text-center mb-4">Our Mission: Empowering You with Clarity</h2>
+                <p>ClauseGuard was born from that pain. Our primary motive is to <strong>empower individuals</strong> by making complex legal documents easy to understand. We aim to <strong>level the playing field</strong>, ensuring that anyone, regardless of their legal expertise, can sign contracts, terms of service, and other agreements with <strong>confidence and full awareness</strong> of what they entail.</p>
+                <p>Our unique strength lies in our <strong>accessible and personalized AI-driven analysis</strong>. While other tools might exist for legal professionals, ClauseGuard is built for everyone. It combines powerful AI analysis with a simple, intuitive interface (URL, file upload, or text paste) and presents the complex findings in a clean, interactive chat format. The ability to tailor the analysis to a user's specific profession and concerns makes the feedback <strong>highly relevant and actionable</strong>.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3">
+        <p>&copy; 2025 ClauseGuard. All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTopBtn" class="btn btn-primary rounded-circle back-to-top-btn" title="Go to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

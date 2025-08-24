@@ -1,0 +1,299 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #f0f2f5, #e0e5ec); /* Subtle gradient */
+    min-height: 100vh; /* Ensure gradient covers full viewport height */
+}
+
+/* Form Control Focus and Validation */
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-control.is-valid {
+    border-color: #28a745;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%2328a745' d='M2.3 6.73L.6 4.53c-.4-.4-.13-.4-.13-.13L.6 4.53l1.7 2.2L7.4 1.73l.7-.7c.4-.4.13-.4.13-.13L7.4 1.73l-5.1 5z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23dc3545' d='M.646.646L7.354 7.354 7.354.646.646 7.354z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+/* About Section Background */
+.about-section-bg {
+    background-color: #f0f8ff; /* AliceBlue or a similar light, distinct color */
+}
+
+/* Navigation Bar */
+.navbar {
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    transition: transform 0.3s ease, color 0.3s ease; /* Smooth transition */
+}
+
+.navbar-nav .nav-link:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+    color: #0d6efd; /* Change color on hover */
+}
+
+.navbar-nav .nav-link.active {
+    position: relative;
+    color: #0d6efd !important; /* Ensure active color */
+}
+
+.navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px; /* Position below the text */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%; /* Width of the underline */
+    height: 3px; /* Thickness of the underline */
+    background-color: #0d6efd; /* Color of the underline */
+    border-radius: 2px; /* Rounded corners for the underline */
+}
+
+/* Hero Section */
+.hero {
+    position: relative; /* Needed for absolute positioning of parallax-bg */
+    padding: 100px 0;
+    animation: fadeIn 2s ease-in-out;
+    overflow: hidden; /* Hide overflow from parallax-bg */
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    position: relative; /* Keep content above parallax-bg */
+    z-index: 1; /* Ensure content is on top */
+}
+
+.hero .container {
+    position: relative; /* Keep content above parallax-bg */
+    z-index: 1; /* Ensure content is on top */
+}
+
+.parallax-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://via.placeholder.com/1920x1080/007bff/ffffff?text=Legal+Background'); /* Placeholder image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* This creates the parallax effect */
+    z-index: 0; /* Place behind content */
+    filter: brightness(0.5); /* Darken the background */
+}
+
+/* Main Content */
+main h2 {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Feature Section */
+.feature-card {
+    border: none;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Increased shadow */
+    transition: transform 0.3s;
+    margin-bottom: 30px; /* Added margin */
+}
+
+.feature-card:hover {
+    transform: translateY(-8px); /* Increased lift on hover */
+}
+
+.feature-card .card-body {
+    padding: 30px; /* Increased padding */
+}
+
+.feature-card .card-title {
+    font-size: 1.8rem; /* Increased font size */
+}
+
+.feature-card .card-text {
+    font-size: 1.1rem; /* Increased font size */
+}
+
+/* How It Works Section */
+.how-it-works {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+.step-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Increased shadow */
+    transition: transform 0.3s;
+    margin-bottom: 30px; /* Added margin */
+}
+
+.step-card:hover {
+    transform: translateY(-8px); /* Increased lift on hover */
+}
+
+.step-card .card-body {
+    padding: 30px; /* Increased padding */
+}
+
+.step-card h3 {
+    font-size: 1.8rem; /* Increased font size */
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.step-card p {
+    font-size: 1.1rem; /* Increased font size */
+}
+
+/* Why It's Important Section */
+.why-important {
+    padding: 60px; /* Increased padding */
+    background-color: #e9f7ef; /* Light green background */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Added shadow */
+}
+
+.why-important ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.why-important ul li {
+    padding-left: 1.5em;
+    text-indent: -1.5em;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.why-important ul li::before {
+    content: "âœ”";
+    color: #0d6efd;
+    margin-right: 10px;
+}
+
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Reveal Animation */
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animated-heading {
+    opacity: 0; /* Start hidden */
+    animation: revealUp 1s ease-out forwards; /* Apply animation */
+}
+
+/* Animated Component */
+.animated-component {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: revealUp 0.8s ease-out forwards;
+    animation-delay: 0.2s; /* Add a slight delay */
+}
+
+/* Icons */
+.icon-large {
+    font-size: 3rem; /* Adjust as needed */
+    color: #0d6efd; /* Primary color */
+}
+
+/* Analysis Results Section */
+.analysis-results-section {
+    background-color: #ffffff; /* White background */
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    padding: 30px;
+    opacity: 0; /* Start hidden for animation */
+    transform: translateY(20px); /* Start slightly below for animation */
+    animation: revealUp 0.8s ease-out forwards; /* Apply reveal animation */
+}
+
+/* Chat Box */
+.chat-box {
+    background-color: #f8f9fa;
+}
+
+.chat-message {
+    margin-bottom: 15px;
+}
+
+.chat-message.user {
+    text-align: right;
+}
+
+.chat-message.bot .message-content {
+    background-color: #e9ecef;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.chat-message.user .message-content {
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Back to Top Button */
+.back-to-top-btn {
+    display: none; /* Hidden by default */
+    position: fixed; /* Fixed position */
+    bottom: 30px; /* 30px from the bottom */
+    right: 30px; /* 30px from the right */
+    z-index: 99; /* High z-index to be on top */
+    border: none; /* Remove borders */
+    outline: none; /* Remove outline */
+    background-color: #0d6efd; /* Primary color */
+    color: white; /* White text color */
+    cursor: pointer; /* Add a mouse pointer on hover */
+    padding: 15px; /* Some padding */
+    border-radius: 50%; /* Rounded shape */
+    font-size: 1.5rem; /* Icon size */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Subtle shadow */
+    transition: background-color 0.3s, transform 0.3s; /* Smooth transition */
+}
+
+.back-to-top-btn:hover {
+    background-color: #0a58ca; /* Darker shade on hover */
+    transform: scale(1.1); /* Slightly enlarge on hover */
+}
